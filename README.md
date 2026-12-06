@@ -6,7 +6,7 @@
 
 ### 🌍 Languages
 
-Italian (native) · English (C1) · Spanish (B2)
+Italian | English | Spanish
 
 ### 📫 Contact
 
